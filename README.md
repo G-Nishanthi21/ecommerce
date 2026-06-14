@@ -1,103 +1,133 @@
-# 🍽️ Recipe Management System
+🛒 BlueBerry - Grocery E-Commerce Website
 
-## About the Project
+A responsive grocery e-commerce frontend website built with HTML and CSS — featuring product listings, categories, deals, new arrivals, top vendors, and a complete footer.
 
-This is a Recipe Management System developed using Django and Django REST Framework. The project helps manage recipes, chefs, and categories in a simple and organized way.
 
-Users can add recipes, upload images, view recipe details, and organize recipes based on categories.
+🚀 Tech Stack
 
-This project was created to improve backend development skills and gain hands-on experience with API development using Django.
 
----
+Frontend: HTML5, CSS3
+Styling: Custom CSS
+Icons & Emojis: Unicode / Emoji icons
 
-## Features
 
-* Add and manage recipes
-* Store chef details
-* Categorize recipes
-* Upload recipe images
-* View recipe information through APIs
-* Django admin support
 
----
+📁 Project Structure
 
-## Built With
+blueberry-ecommerce/
+├── index.html           # Main HTML file
+├── style.css            # All styles
+└── assets/
+    ├── blueberrry.jpg       # Logo
+    ├── front blue berry.png # Hero banner image
+    ├── girl.jpg             # Category section image
+    ├── vegee.jpg            # Vegetables category
+    ├── fruitsss.webp        # Fruits category
+    ├── cold.webp            # Cold Drinks category
+    ├── bak.webp             # Bakery category
+    ├── 1.jpg                # Deal product images
+    ├── 2.jpg
+    ├── 3.jpg
+    ├── 5.jpg
+    ├── biscuit.png          # Snack banner
+    ├── water.png            # Fruits banner
+    ├── women.jpeg           # Offer banner
+    ├── img1.jpg             # New arrival images
+    ├── img22.jpg
+    ├── img3.jpg
+    ├── img4.jpg
+    ├── free.png             # Shipping icon
+    ├── 24.png               # Support icon
+    ├── return.png           # Return icon
+    ├── payment.png          # Payment icon
+    ├── girl vegetables.jpg  # Top vendors image
+    ├── stylegirl.jpg        # Team leader image
+    ├── tomato.jpg           # Blog images
+    ├── pumkin.jpg
+    ├── apple.jpg
+    ├── apple1.jpg
+    ├── farming1.png         # Instagram section images
+    ├── farming2.jpg
+    ├── farming3.jpg
+    ├── farming4.png
+    ├── farming5.png
+    ├── farming6.jpg
+    ├── google.png           # App store badges
+    └── app.png
 
-* Python
-* Django
-* Django REST Framework
-* SQLite
-* Git & GitHub
 
----
+🌐 Sections Overview
 
-## Project Structure
+SectionDescriptionNavbar (Top)Logo, category dropdown, search bar, account, wishlist, cartNavbar (Bottom)Home, Categories, Products, Pages, Blog, Offers, City selectorHero Banner"Flat 30% Offer — Explore Healthy & Fresh Fruits" with Shop NowExplore CategoriesVegetables (485), Fruits (291), Cold Drinks (49), Bakery (08)Day of the Deal4 deal product cards — Nuts, Juice, Chips, SpicePromo BannersTasty Snack & Fresh Fruits — dual banner with Shop NowOffer Banner25% off Fresh & Organic VegetablesNew Arrivals8 product cards across 2 rowsServices StripFree Shipping, 24x7 Support, 30 Days Return, Secure PaymentTop Vendors4 vendor listings with product countsTeam SectionTeam leader profile — Nikii AlbartBlog Section4 blog cards with date and marketing guidesInstagram Grid6 farming/lifestyle images with #insta tagBrands DirectoryJewellery, Footwear, Fashion, Cosmetics brand listsFooterLogo, categories, company, account, contact info
 
-receipe-management
-├── food
-├── receipe
-├── recipe_images
-├── recipe_files
-├── chef_photos
-├── manage.py
 
----
+🧭 Navbar Features
 
-## How to Run
+Top Navbar
 
-Clone the repository:
 
-```bash
-git clone https://github.com/G-Nishanthi21/receipe-management.git
-```
+Logo — BlueBerry branding with image
+Search Bar — Category dropdown + text input + search icon
+Account — Login icon with account label
+Wishlist — Heart icon showing 3 items
+Cart — Cart icon showing 4 items
 
-Move to project folder:
 
-```bash
-cd receipe-management
-```
+Bottom Navbar
 
-Create virtual environment:
 
-```bash
-python -m venv venv
-```
+Navigation links: Home, Categories, Products, Pages, Blog, Offers
+City Selector — Delhi, Surat, Rajkot, Udaipur dropdown
 
-Activate environment:
 
-```bash
-venv\Scripts\activate
-```
 
-Install dependencies:
+🛍️ Product Card Structure
 
-```bash
-pip install -r requirements.txt
-```
+Each product card contains:
 
-Run the server:
 
-```bash
-python manage.py runserver
-```
+Product image
+Category label + Star rating (⭐⭐⭐⭐☆)
+Product name/description
+Discounted price + Original price + Pack size
 
-Open in browser:
 
-```text
-http://127.0.0.1:8000/
-```
 
----
+🏪 Categories
 
-## Future Enhancements
+CategoryItem CountVegetables485 itemsFruits291 itemsCold Drinks49 itemsBakery08 items
 
-* User authentication
-* Search functionality
-* Better UI design
-* Deployment support
 
----
+🚚 Service Highlights
 
-## Author
+FeatureDetailsFree ShippingOn all orders above $20024x7 SupportContact anytime, any day30 Days ReturnEasy return within 30 daysSecure PaymentSafe and encrypted checkout
 
-Developed by **Nishanthi G**
+
+⚙️ Setup & Usage
+
+No build tools or installations needed — pure HTML & CSS.
+
+bash# 1. Clone the repository
+git clone https://github.com/G-Nishanthi21/ecommerce.git
+cd ecommerc
+
+# 2. Open in browser
+open index.html
+# or just double-click index.html
+
+
+Make sure all image files are in the same folder as index.html for images to load correctly.
+
+
+
+
+📦 Future Improvements
+
+
+ Add JavaScript for cart and wishlist functionality
+ Connect to Django backend for dynamic products
+ Add responsive mobile layout with Bootstrap
+ Implement login/signup with Django authentication
+ Add payment gateway integration
+
+
